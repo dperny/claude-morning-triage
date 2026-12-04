@@ -1,0 +1,14 @@
+# My own work data stays local: the ledger and the per-task files.
+ledger.md
+tasks/
+
+# Local Claude Code settings and state for this machine.
+.claude/settings.local.json
+.claude/worktrees/
+
+# Backups and editor leftovers.
+*.bak
+*.bak-*
+*~
+.DS_Store
+Thumbs.db
